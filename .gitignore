@@ -1,0 +1,7 @@
+.DS_Store
+.env
+.env.*
+sakoocloud.json
+.venv/
+__pycache__/
+*.sqlite3
